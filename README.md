@@ -63,3 +63,6 @@ The Excel dashboard file is available in this repository.
 
 I am a Data Science student learning Data Analytics and working on practical projects to improve my skills.
 
+## Dashboard preview
+![Sales Performance Dashboard](Dashboard.png)
+
