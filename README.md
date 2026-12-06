@@ -1,5 +1,3 @@
-# Sales-Performance-Dashboard
-
 # Sales Performance Dashboard | Excel Project
 
 ## About This Project
